@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es"> 
+<!-- Accesibilidad (Lectores de pantalla): Si un alumno ciego o con disminución visual usa un software que lee la pantalla en voz alta, el programa sabrá que debe usar la pronunciación en español y no en inglés. 
+
+Traducción automática: Cuando entrás a una página en inglés, Chrome te ofrece traducirla. El navegador sabe en qué idioma está la página gracias a este atributo.  -->
+
+<head>
+    <meta charset="UTF-8">
+    <!--El sistema UTF-8 es un estándar universal que incluye prácticamente todos los caracteres, emojis y símbolos de casi todos los idiomas del mundo. Al poner esa línea, te asegurás de que tu web se lea perfecto en cualquier computadora o celular. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--name="viewport": Le avisa al navegador: "¡Atención! Te voy a dar las reglas de cómo empaquetar y escalar esta página en las pantallas". 🔍
+
+    content="width=device-width": Esto significa que el ancho de la página web debe estirarse o achicarse para coincidir exactamente con el ancho del dispositivo (device-width) que el usuario está usando. Si es un iPhone, usará ese ancho; si es una tablet, usará el de la tablet. 📐
+
+    initial-scale=1.0: Establece el nivel de zoom inicial cuando la página se carga por primera vez. El valor 1.0 significa "zoom normal" (ni muy lejos, ni muy cerca). Esto evita que el usuario tenga que hacer "pellizco" con los dedos para poder leer el texto. 🔎-->
+
+
+    <title>Código Vivo: Manual Interactivo de HTML y Bootstrap</title> <!--Es el nombre que aparece en la solapa-->
+
+    <!-- Se vincula Bootstrap de forma externa como pide la Unidad 3 -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+        /* CSS personalizado para reforzar los conceptos visuales - Comentario en CSS */
+        .caja-explicativa {
+            border: 2px dashed #6c757d;
+            padding: 15px;
+            margin-bottom: 20px;
+            background-color: #f8f9fa;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Etiqueta semántica HEADER (Unidad 1) -->
+    <header class="bg-primary text-white text-center py-5 mb-4">
+        <div class="container">
+            <!-- La idea del título explícito -->
+            <h1 class="display-4 fw-bold text-uppercase">&lt;h1&gt; Título principal de tu página &lt;/h1&gt;</h1>
+            <!-- &lt; significa Less Than (Menor que: <)
+                &gt; significa Greater Than (Mayor que: >)-->
+            <p class="lead">Este elemento le dice a los buscadores y a los alumnos cuál es el tema más importante de la web.</p>
+        </div>
+    </header>
+
+        
+
+    <!-- Contenedor principal de Bootstrap para el Maquetado -->
+    <main class="container">
+        <div class="row">
+            
+            <!--Tengo o analice hasta aca, 06/07/26-->
+
+            <!-- SECCIÓN PRINCIPAL (Columna de la izquierda) -->
+            <section class="col-md-8">
+                <div class="caja-explicativa">
+                    <h2>&lt;h2&gt; Esto es un subtítulo &lt;/h2&gt;</h2>
+                    <p>&lt;p&gt; Hola alumnos. Esto es un párrafo de texto. Aquí es donde se escribe el contenido o la información principal que queremos que la gente lea. &lt;/p&gt;</p>
+                </div>
+
+                <div class="caja-explicativa">
+                    <h2>&lt;h2&gt; Insertar Multimedia (Unidad 2) &lt;/h2&gt;</h2>
+                    <p>En 8vo grado podemos enseñarles cómo la web se volvió interactiva gracias a las etiquetas nativas:</p>
+                    
+                    <!-- Ejemplo de video adaptativo con Bootstrap -->
+                    <div class="ratio ratio-16x9 my-3">
+                        <video controls>
+                            <source src="tu-video-educativo.mp4" type="video/mp4">
+                            Tu navegador no soporta la reproducción de video.
+                        </video>
+                    </div>
+                    <span class="text-muted">Etiqueta &lt;video&gt; con controles nativos de HTML5.</span>
+                </div>
+            </section>
+
+            <aside class="col-md-4">
+
+    <div class="mb-4 p-3 bg-white border border-secondary rounded shadow-sm">
+        <a href="Recursos.htm" class="btn btn-secondary w-100 mb-3 fw-bold text-uppercase">Boton a otra Página</a>
+        
+        <div style="font-size: 0.9rem; color: #495057;">
+            <p class="mb-1">Este botón es en realidad una etiqueta nativa <code>&lt;a&gt;</code> (un enlace común).</p>
+            <p class="mb-0">Para que tenga forma de botón gris, le agregamos las clases de Bootstrap <code>class="btn btn-secondary w-100"</code>.</p>
+        </div>
+    </div>
+    <div class="p-4 mb-3 bg-light rounded border border-primary">
+        <h4>&lt;aside&gt; Barra lateral &lt;/aside&gt;</h4>
+        <p class="mb-0">Se usa para contenido secundario, como datos curiosos, enlaces recomendados o notas al margen para la clase.</p>
+        <hr>
+        <a href="https://getbootstrap.com/" class="btn btn-outline-primary w-100">&lt;a&gt; Enlace a Bootstrap &lt;/a&gt;</a>
+    </div>
+
+</aside>
+
+        </div>
+    </main>
+
+    <!-- PIE DE PÁGINA (Unidad 1) -->
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <div class="container">
+            <p class="mb-0">&lt;footer&gt; Pie de página - Profesorado CONSUDEC 2026 &lt;/footer&gt;</p>
+        </div>
+    </footer>
+
+    <!-- JS de Bootstrap por si en el futuro agregas menús interactivos o alertas -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

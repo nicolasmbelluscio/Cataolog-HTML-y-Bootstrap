@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Laboratorio de Componentes Interactivos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <style>
+        /* Mantenemos tu CSS para que las dos páginas tengan coherencia */
+        .caja-explicativa {
+            border: 2px dashed #6c757d;
+            padding: 15px;
+            margin-bottom: 20px;
+            background-color: #f8f9fa;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="bg-primary text-white text-center py-5 mb-4">
+        <h1 class="display-4 fw-bold text-uppercase">&lt;HTML&gt; Laboratorio Interactivo</h1>
+        <p class="lead">Segunda Página: Aprendiendo a interactuar con los elementos nativos.</p>
+    </header>
+
+    <main class="container">
+        <div class="row">
+            
+            <section class="col-md-8">
+                
+               <div class="caja-explicativa">
+                    <h2>&lt;input type="radio"&gt; Selección Única</h2>
+                    <p>Ideal para cuestionarios o trivias donde solo una respuesta puede ser la correcta.</p>
+                    
+                    <div class="form-check mb-2">
+                        <input class="form-check-input" type="radio" name="trivia" id="opcionA">
+                        <label class="form-check-label" for="opcionA">Opción A: HTML es un lenguaje de programación.</label>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input class="form-check-input" type="radio" name="trivia" id="opcionB">
+                        <label class="form-check-label" for="opcionB">Opción B: HTML es un lenguaje de marcas/etiquetas.</label>
+                    </div>
+                    
+                    <p class="text-muted small"><strong>Cómo se programa:</strong> Al compartir el mismo atributo <code>name=""</code>, el navegador sabe que si seleccionás uno, se desmarca el otro.</p>
+                </div>
+
+                <div class="caja-explicativa">
+                    <h2>&lt;input type="checkbox"&gt; Caja de Verificación</h2>
+                    <p>Se utiliza para listas de tareas o cuando el alumno puede tildar múltiples opciones a la vez.</p>
+                    
+                    <div class="form-check mb-3">
+                        <input class="form-check-input" type="checkbox" id="tarea1">
+                        <label class="form-check-label" for="tarea1">Marcar esta lección como completada por la clase.</label>
+                    </div>
+                    
+                    <p class="text-muted small"><strong>Cómo se programa:</strong> Se usa la etiqueta nativa <code>&lt;input type="checkbox"&gt;</code> combinada con las clases de formulario de Bootstrap.</p>
+                </div>
+
+                <div class="caja-explicativa">
+                    <h2>&lt;select&gt; Menú de Opciones Desplegable</h2>
+                    <p>Ideal cuando tenés muchas opciones pero querés ahorrar espacio limpio en la pantalla.</p>
+                    
+                    <select class="form-select mb-3" aria-label="Selector didáctico">
+                        <option selected>Elegí tu nivel de HTML preferido:</option>
+                        <option value="1">Nivel Inicial (Etiquetas básicas)</option>
+                        <option value="2">Nivel Intermedio (Multimedia y Formularios)</option>
+                        <option value="3">Nivel Avanzado (Bootstrap y Estilos)</option>
+                    </select>
+                    
+                    <p class="text-muted small"><strong>Cómo se programa:</strong> La etiqueta contenedora es <code>&lt;select&gt;</code>, y cada renglón de adentro es un <code>&lt;option&gt;</code>. Le pusimos la clase <code>form-select</code> de Bootstrap para que tenga la flechita prolija a la derecha.</p>
+                </div>
+
+            </section>
+
+            <aside class="col-md-4">
+                <div class="mb-4 p-3 bg-white border border-secondary rounded shadow-sm">
+                    <figure class="mb-4 text-center p-2 bg-white border rounded shadow-sm">
+        
+        <img src="Nico B.jpg" alt="Foto de Nico Belluscio" class="img-fluid rounded mb-2">
+        
+        <figcaption class="figure-caption text-dark fw-bold small">
+            El futuro profe de informática Nico Belluscio
+        </figcaption>
+        
+        <div class="mt-2 text-start bg-light p-2 rounded" style="font-size: 0.8rem; color: #6c757d;">
+            <span class="badge bg-dark mb-1">Dato Técnico</span>
+            <p class="mb-0">Se usó la etiqueta semántica <code>&lt;figure&gt;</code> para agrupar la imagen y su descripción, cumpliendo con la accesibilidad de la Unidad 2.</p>
+        </div>
+    </figure>
+                    <a href="index.htm" class="btn btn-secondary w-100 mb-3 fw-bold text-uppercase">Volver al Index</a>
+                    <div style="font-size: 0.9rem; color: #495057;">
+                        <p class="mb-0">Este botón usa un enlace apuntando a <code>index.html</code> para que tus alumnos puedan regresar a la página principal con un clic.</p>
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+</body>
+</html>
